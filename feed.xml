@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>The Spitzen-Körper Thelema</title>
+    <link>https://YOURNAME.github.io/sktelema-podcast</link>
+    <atom:link href="https://YOURNAME.github.io/sktelema-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>en</language>
+    <description>A private archive of Western esoteric texts, read aloud. Public domain grimoires, theosophical writings, hermetic philosophy, alchemical treatises. Support the archive on Patreon: https://www.patreon.com/SpitzenKorperThelema</description>
+    <itunes:author>The Spitzen-Körper Thelema</itunes:author>
+    <itunes:category text="Society &amp; Culture">
+      <itunes:category text="Philosophy"/>
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <lastBuildDate>Tue, 14 Apr 2026 04:50:27 +0000</lastBuildDate>
+    <copyright>Public Domain texts. Narration and production: The Spitzen-Körper Thelema</copyright>
+    
+    <item>
+      <title>Eliphas Levi — Magical Equilibrium &amp; The Triangle of Pantacles | Ritual of Transcendental Magic</title>
+      <description><![CDATA[EPISODE 1: Eliphas Levi — Magical Equilibrium & The Triangle of Pantacles
+
+From: The Ritual of Transcendental Magic (1856)
+Translated by Arthur Edward Waite (1896)
+Public domain.
+
+In this episode we read chapters 2 and 3 of Levi's Ritual. Magical Equilibrium establishes the law of polarity as the foundational principle of all magical operation. The Triangle of Pantacles moves into practical evocation — Trithemius on conjuration, Schroepffer's dangerous experiments in Leipzig, and the kabalistic theory of ABRACADABRA.
+
+ABOUT ELIPHAS LEVI
+Born Alphonse Louis Constant in Paris, 1810. Trained for the priesthood; abandoned his vows. Published the Dogma and Ritual of High Magic in 1856. Died 1875. His work directly shaped the Golden Dawn, Crowley, Blavatsky, and the entire arc of Western occultism through the 20th century.
+
+TEXTS REFERENCED IN THIS EPISODE
+- Agrippa, Three Books of Occult Philosophy (1531)
+- Trithemius, Steganography (written c. 1499)
+- Waite, The Pictorial Key to the Tarot (1910)
+
+NEXT EPISODE
+We return to Levi — the Dogma, Chapter 1: The Absolute. The theoretical engine beneath the Ritual.
+
+Support the archive at Patreon: [YOUR LINK]]]></description>
+      <enclosure url="https://YOURNAME.github.io/sktelema-podcast/episodes/EP001_Levi/EP001_brian.mp3" length="12937439" type="audio/mpeg"/>
+      <guid isPermaLink="false">EP001_Levi</guid>
+      <pubDate>Thu, 09 Apr 2026 16:45:46 +0000</pubDate>
+      <itunes:episode>001</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>13:28</itunes:duration>
+      <itunes:summary><![CDATA[EPISODE 1: Eliphas Levi — Magical Equilibrium & The Triangle of Pantacles
+
+From: The Ritual of Transcendental Magic (1856)
+Translated by Arthur Edward Waite (1896)
+Public domain.
+
+In this episode we read chapters 2 and 3 of Levi's Ritual. Magical Equilibrium establishes the law of polarity as the foundational principle of all magical operation. The Triangle of Pantacles moves into practical evocation — Trithemius on conjuration, Schroepffer's dangerous experiments in Leipzig, and the kabalistic ]]></itunes:summary>
+    </item>
+    <item>
+      <title>Agrippa&#x27;s Three Books of Occult Philosophy — The Scales of Numbers (Chapters V-VII)</title>
+      <description><![CDATA[We read chapters V through VII of Agrippa's *Three Books of Occult Philosophy*, exploring the numerology that underlies all Western magic. Agrippa teaches the doctrine of correspondence: each number (One, Two, Three, Four) contains within it an entire cosmos, manifesting across seven planes of being. The number Two is both generation and discord; the number Three is perfection and holiness; the number Four is the Tetractys—the foundation of all divinity and knowledge. This systematic numerology shaped every magical order that followed, from Rosicrucianism to the Golden Dawn to modern Hermetic practice. Essential for understanding sacred mathematics, Tarot correspondences, and Kabbalistic meditation.]]></description>
+      <enclosure url="https://YOURNAME.github.io/sktelema-podcast/episodes/EP002_Heinrich_Cornelius_Agrippa/EP002_brian.mp3" length="9578616" type="audio/mpeg"/>
+      <guid isPermaLink="false">EP002_Heinrich_Cornelius_Agrippa</guid>
+      <pubDate>Fri, 10 Apr 2026 04:48:16 +0000</pubDate>
+      <itunes:episode>002</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>9:58</itunes:duration>
+      <itunes:summary><![CDATA[We read chapters V through VII of Agrippa's *Three Books of Occult Philosophy*, exploring the numerology that underlies all Western magic. Agrippa teaches the doctrine of correspondence: each number (One, Two, Three, Four) contains within it an entire cosmos, manifesting across seven planes of being. The number Two is both generation and discord; the number Three is perfection and holiness; the number Four is the Tetractys—the foundation of all divinity and knowledge. This systematic numerology ]]></itunes:summary>
+    </item>
+    <item>
+      <title>The Mathematical Formula for Summoning Spirits — Agrippa&#x27;s Method</title>
+      <description><![CDATA[Agrippa's Fourth Book teaches the operational method of Renaissance magic. Given a natal chart, the magus derives spirit names through calculation: planetary positions yield consonants, house degrees yield vowels. Each good spirit has a mirror evil counterpart, derived by reversing the zodiacal sequence. The names are then compressed into celestial characters—geometric sigils that carry the power of the entire astronomical configuration. This is rational theurgy.]]></description>
+      <enclosure url="https://YOURNAME.github.io/sktelema-podcast/episodes/EP003_Henry_Cornelius_Agrippa/EP003_brian.mp3" length="11524842" type="audio/mpeg"/>
+      <guid isPermaLink="false">EP003_Henry_Cornelius_Agrippa</guid>
+      <pubDate>Tue, 14 Apr 2026 04:31:20 +0000</pubDate>
+      <itunes:episode>003</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>12:00</itunes:duration>
+      <itunes:summary><![CDATA[Agrippa's Fourth Book teaches the operational method of Renaissance magic. Given a natal chart, the magus derives spirit names through calculation: planetary positions yield consonants, house degrees yield vowels. Each good spirit has a mirror evil counterpart, derived by reversing the zodiacal sequence. The names are then compressed into celestial characters—geometric sigils that carry the power of the entire astronomical configuration. This is rational theurgy.]]></itunes:summary>
+    </item>
+  </channel>
+</rss>
